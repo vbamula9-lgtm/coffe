@@ -7,6 +7,8 @@
   <title>Coffe Shop</title>
   <!-- Linking font awesome for icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+  <!-- Linking swiper CSS -->
   <link rel="stylesheet" href="p1_style.css">
 </head>
 
@@ -72,8 +74,10 @@
         <div class="about-details">
           <h2 class="section-title">About Us</h2>
           <p class="text">
-            We believe coffee shouldn’t be a rushed routine—it should be a moment you actually look forward to. We source high-elevation beans from ethical, small-lot farms and roast them in small batches to bring out every natural note. Whether it’s a quick morning espresso or a slow pour-over, we’re here to
-             put honest, freshly roasted craft in your cup.
+            We believe coffee shouldn’t be a rushed routine—it should be a moment you actually look forward to. We
+            source high-elevation beans from ethical, small-lot farms and roast them in small batches to bring out every
+            natural note. Whether it’s a quick morning espresso or a slow pour-over, we’re here to
+            put honest, freshly roasted craft in your cup.
           </p>
           <div class="social-link-list">
             <a href="#" class="social-link"><i class="fa-brands
@@ -84,10 +88,103 @@
                fa-x-twitter"></i></a>
           </div>
         </div>
-        </div>
+      </div>
     </section>
+
+    <!-- Menu section -->
+    <section class="menu-section">
+      <div class="section-content">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <img src="Hot-beverage.png" alt="Hot-coffee" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name">HOT Coffee</h3>
+                <p class="text">Rich, bold, and steaming hot—the ultimate comfort to jumpstart your day. </p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="Cold-beverage.png" alt="Cold-coffee" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name"> Cold Coffee</h3>
+                <p class="text"> Bold espresso meets ice-cold perfection. Your daily pick-me-up, cooled down. </p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="juice.png" alt="Juice" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name">Juice</h3>
+                <p class="text">Pure, vibrant, and squeezed straight from the source. </p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="ice-cream.png" alt="IceCream" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name">Ice cream</h3>
+                <p class="text">Handcrafted happiness, one scoop at a time. </p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="pizza.png" alt="Pizza" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name">Pizza</h3>
+                <p class="text">Crispy crust, rich sauce, and melty cheese—baked to golden perfection. </p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="burger.png" alt="Burger" class="menu-image">
+              <div class="menu-details">
+                <h3 class="name">Burger</h3>
+                <p class="text">Juicy, stacked high, and seared to perfection between toasted buns. </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+    <!-- Testimonial Section -->
+    <section class="testimonials-sections">
+      <h2 class="section-title">Testimonials</h2>
+      <div class="section-content">
+        <div class="slider-container swiper">
+          <div class="slider-wrapper">
+            <ul class="testimonials-list swiper-wrapper">
+              <li class="testimonial swiper-slide">
+                <img src="TR.jpg" alt="User" class="user-image">
+                <h3 class="name">TR-6</h3>
+                <i class="feedback">"Must CUM here"</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="mok.jpg" alt="User" class="user-image">
+                <h3 class="name">Mokshit</h3>
+                <i class="feedback">"Had a good time"</i>
+              </li>
+              <li class="testimonial swiper-slide">
+                <img src="vish.jpg" alt="User" class="user-image">
+                <h3 class="name">Vishesh</h3>
+                <i class="feedback">"Bhai kon kon chal raha hai?"</i>
+              </li>
+            </ul>
+
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
   </main>
 
+
+  <!--Linking swiper script -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+  <!-- Liking custom script -->
   <script src="p1_app.js"></script>
 </body>
 
